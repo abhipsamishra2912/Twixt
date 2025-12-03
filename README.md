@@ -1,1 +1,8 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/E8F7BbGS)
+Submitted by: Abhipsa Mishra
+Roll No.: 2025101038
+Section: B
+
+
+The command-line TWIXT project has successfully transitioned from a static board display (Phase 1) to a fully functional, rules-compliant game. All core mechanics—including the unique crossing and link removal rule and the path-finding win condition check—are working properly, providing a complete and accurate implementation of the TWIXT experience.
+
+ENJOY PLAYING WITH YOUR FRIENDS !!!!!!!
